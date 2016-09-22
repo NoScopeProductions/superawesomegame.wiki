@@ -1,5 +1,5 @@
 Super Awesome Game Wiki!
 
 - [[Home]]
-- [[Discussions]]
+- [[Hangouts]]
 - [[Ideas]]
