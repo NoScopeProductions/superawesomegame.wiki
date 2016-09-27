@@ -15,7 +15,12 @@ A fps where all guns have sniper-level accuracy. The players are all invisible l
 
 source: https://www.reddit.com/r/gameideas/comments/2pkgse/a_fps_where_all_guns_have_sniperlevel_accuracy/
 
-***
-
 Then there was this website which just has some abstract mechanics and ideas, some have some draw ups, pretty helpful
 http://www.squidi.net/three/
+
+***
+
+### Best Idea
+(Actually kind of similar to the one-bullet idea.) Brawl idea was mentioned on r/overwatch where it would be all D.Va's but only one mech at a time. Whoever kills the mech pilot gets the next mech and extra points for the mech kill. There's a game called What the Box with a similar concept.
+
+source: https://www.reddit.com/r/Overwatch/comments/52qwqe/brawl_idea_fight_me_irl/
