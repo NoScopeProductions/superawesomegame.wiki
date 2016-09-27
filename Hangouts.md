@@ -2,7 +2,7 @@
 Topic: Refining the Gunbound/worms idea
 
 Action Items:
-Stefano: Type up your Gunbound/worms concept so we can build off of it.
+Stefano - Type up your Gunbound/worms concept so we can build off of it.
 
 
 ### Hangouts Monday 9/26/2016
