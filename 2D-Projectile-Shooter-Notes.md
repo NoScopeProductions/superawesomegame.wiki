@@ -1,6 +1,4 @@
-# 2D Projectile Shooter Idea (title pending)
-
-## Basic Gameplay
+# Basic Gameplay
 - Turn based online multiplayer game
 - Each player controls one unit
 - On each player's turn, the objective is to position their character such that they are able to find an angle and power that will allow them to shoot a projectile and hit an enemy, dealing damage.
@@ -8,7 +6,7 @@
 - Angle is limited to a certain range based on the slope the player is currently standing on.
 
 
-## Terrain/Maps
+# Terrain/Maps
 - Maps should (in my opinion) be hand crafted and not procedurally generated.
 - Terrain is destructible and missed shots can create craters that enemies/allies will have to deal with.
 - Players that fall through the bottom of the map (by walking off a ledge or getting shot) are instantly killed.
@@ -19,7 +17,7 @@
     - **Portals** - Teleports a projectile from one location to another (maintaining momentum).
     - _Ideas for more weather patterns?_
 
-## Characters / Classes
+# Characters / Classes
 - Players can choose from a variety of characters/classes with different play styles
     - Each class has three weapon modes
         - **Primary** -  Basic projectile that inflicts a minimal amount of damage
@@ -28,7 +26,7 @@
             - Goes on cooldown when used (3-5 turns)
     - Each class' weapons should vary significantly, and no two classes should play the same.
 
-## Items / Loadout
+# Items / Loadout
 - In addition to class, players can choose a loadout of items or powerups that they can use during their turn.
 - The player only has a limited inventory space to carry these items
 - Some items take up more room than others
@@ -41,7 +39,7 @@
     - **Medkit** - Restores a portion of the player's health, the player's turn is over as soon as this item is used (i.e. the player cannot shoot).
     - _Ideas for more items?_
 
-## Game Modes
+# Game Modes
 - Multiplayer Deathmatch
     - **Team Deathmatch** - Each team is given a set amount of respawns
     - **Free For All** - No respawn, last man standing
