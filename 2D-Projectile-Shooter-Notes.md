@@ -37,6 +37,8 @@
     - **Teleport** - Turns the player's shot into a tracer that teleports the player to its location as soon as it lands.
     - **Wind change** - Randomizes the angle and force of the wind as soon as the player's turn is over, this change is permanent.
     - **Medkit** - Restores a portion of the player's health, the player's turn is over as soon as this item is used (i.e. the player cannot shoot).
+    - **Shield** - Provides invulnerability for one instance of damage.
+    - **Sticky Feet / Tank Track** - Doubles movement range for this turn, allows climbing over steep hills.
     - _Ideas for more items?_
 
 # Game Modes
