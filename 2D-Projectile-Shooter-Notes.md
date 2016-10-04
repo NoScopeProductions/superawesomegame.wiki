@@ -1,3 +1,14 @@
+# MVP
+- Networking 1 v 1 , no fancy room stuff, just fire up client auto connect to existing game
+- Movement 
+- Health
+- Basic HUD: show health, show wind speed
+- Turn based
+- One existing map / terrain
+- terrain should be destructible
+- Basic projectile weapon
+- Wind
+
 # Basic Gameplay
 - Turn based online multiplayer game
 - Each player controls one unit
