@@ -11,4 +11,4 @@
 
 - **Boomerang Cannon** - A class whose projectiles are highly affected by wind, high damage is achieved by performing backshots in which your boomerangs hit a target behind you due to being carried by the wind.
     - _Angle Range_ - Wide, finding a suitable angle with this class is easy, the ability to shoot at high angles should be a given.
-    -**Weapon description TBD**
+    - **Weapon description TBD**
