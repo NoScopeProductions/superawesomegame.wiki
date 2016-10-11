@@ -1,5 +1,5 @@
 # MVP
-- Networking 1 v 1 , no fancy room stuff, just fire up client auto connect to existing game
+- Networking 2v2, client auto connects to existing game
 - Movement 
 - Health
 - Basic HUD: show health, show wind speed
@@ -50,6 +50,7 @@
     - **Medkit** - Restores a portion of the player's health, the player's turn is over as soon as this item is used (i.e. the player cannot shoot).
     - **Shield** - Provides invulnerability for one instance of damage.
     - **Sticky Feet / Tank Track** - Doubles movement range for this turn, allows climbing over steep hills.
+    - **Defensive Gas** - Fires a shot that explodes on a timer, creating a cloud of gas that will slow down projectiles that pass through it until the player's next turn.
     - _Ideas for more items?_
 
 # Game Modes
