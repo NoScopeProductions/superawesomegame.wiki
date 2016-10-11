@@ -1,6 +1,10 @@
 ### Hangouts Monday 10/10/2016
 Topic: Figure out tasks
 
+Action Items for 10/17/2016:
+Stefano - Implement Networking / movement
+Danny - Projectile Shooting
+Joseph - Player stats / HUD
 
 ### Hangouts Monday 10/3/2016
 Topic: Refining the Gunbound/worms idea
