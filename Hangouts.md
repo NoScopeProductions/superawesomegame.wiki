@@ -10,11 +10,6 @@ Joseph - Display health above players
 
 Stefano - Movement, work with Joseph on health bars to sync across network
 
-Action Items for 10/10/2016:
-Stefano - Implement Networking / movement
-Danny - Projectile Shooting
-Joseph - Player stats / HUD
-
 ### Hangouts Monday 10/3/2016
 Topic: Refining the Gunbound/worms idea
 
