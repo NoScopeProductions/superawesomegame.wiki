@@ -3,8 +3,11 @@
 Action Items for 10/24/2016
 
 Kevin - We liked the color / art theme of kingdom rush.
+
 Kevin - More concept art theme like kingdom rush.
+
 Joseph - Display health above players
+
 Stefano - Movement, work with Joseph on health bars to sync across network
 
 Action Items for 10/10/2016:
