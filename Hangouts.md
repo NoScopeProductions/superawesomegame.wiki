@@ -1,7 +1,11 @@
-### Hangouts Monday 10/10/2016
+### Hangouts Monday 10/24/2016
+Kevin - We liked the color / art theme of kingdom rush.
+
+
+### Hangouts Monday 10/17/2016
 Topic: Figure out tasks
 
-Action Items for 10/17/2016:
+Action Items for 10/10/2016:
 Stefano - Implement Networking / movement
 Danny - Projectile Shooting
 Joseph - Player stats / HUD
