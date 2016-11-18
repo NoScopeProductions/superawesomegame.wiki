@@ -4,5 +4,5 @@ Super Awesome Game Wiki!
 - [[Useful Links]]
 - [[Hangouts]]
 - [[Ideas]]
-    - [[2D Projectile Shooter Notes]]
+    - [[2D Projectile Shooter]]
         - [[Classes and Weapons]]
